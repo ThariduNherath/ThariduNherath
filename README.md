@@ -88,7 +88,6 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com?user=ThariduNherath&theme=tokyonight&hide_border=true" alt="streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ThariduNherath&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph" />
 
 <img src="https://raw.githubusercontent.com/ThariduNherath/ThariduNherath/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contributions" />
 
