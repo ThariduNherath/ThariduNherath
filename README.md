@@ -83,11 +83,7 @@ flowchart LR
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ThariduNherath&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThariduNherath&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
-
 <img src="https://streak-stats.demolab.com?user=ThariduNherath&theme=tokyonight&hide_border=true" alt="streak" />
-
 
 <img src="https://raw.githubusercontent.com/ThariduNherath/ThariduNherath/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contributions" />
 
