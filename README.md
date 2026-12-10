@@ -78,18 +78,17 @@ flowchart LR
 | 🎟️ [**NEXUS 2025**](https://github.com/ThariduNherath/event-details) | Cinematic tech event platform | Next.js · Three.js · MongoDB |
 | 📡 [**DevPulse**](https://github.com/ThariduNherath/tourist-planner) | Real-time DevOps learning dashboard | GitHub Actions · Jenkins · Kubernetes |
 
-
 ## 📊 GitHub Stats
 
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=ThariduNherath&theme=tokyonight&hide_border=true" alt="streak" />
 
-<img src="https://raw.githubusercontent.com/ThariduNherath/ThariduNherath/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contributions" />
+
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThariduNherath/ThariduNherath/output/snake-dark.svg" />
-  
+  <img src="https://raw.githubusercontent.com/ThariduNherath/ThariduNherath/output/snake.svg" alt="contribution snake" width="100%" />
 </picture>
 
 </div>
